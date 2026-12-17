@@ -54,3 +54,8 @@ Built a full-scale FIRST Tech Challenge competition robot from scratch on a cons
 ### Official Media & Journey Documentation
 * **Team #33739 Official Instagram:** [@ftc_kvrohtak](https://https://instagram.com/ftc_kvrohtak)
 * **School Feature Documentary (7m 15s):** [Watch Team #33739 Build, Arena & National Championship Journey](https://https://instagram.com/reel/DVKoS-Jk4gQ/)
+
+---
+
+### 2026–27 Season Continuity & Mentorship
+* **Returning Team Captain & Technical Lead (2026–27 Season):** Leading incoming student engineers in chassis iteration, sensor calibration, and Java/Blocks control architecture for the 2026–27 FIRST Tech Challenge cycle.
