@@ -32,3 +32,25 @@ Built a full-scale FIRST Tech Challenge competition robot from scratch on a cons
 ### Official Media & Journey Documentation
 * **Team #33739 Official Instagram:** [@ftc_kvrohtak](https://www.instagram.com/ftc_kvrohtak)
 * **School Feature Documentary (7m 15s):** [Watch Team #33739 Build, Arena & National Championship Journey](https://www.instagram.com/reel/DVKoS-Jk4gQ/)
+
+---
+
+### Verified Hardware, Pit & Championship Gallery
+
+| Robot #33739 Chassis & Wiring | Pit Workstation (#33739 ATL KV Rohtak) |
+| :---: | :---: |
+| ![Robot Chassis](media/robot-chassis.jpeg) | ![Pit Workstation](media/pit-booth.jpeg) |
+
+| National Judges' Choice Award (India 2025-26) | Team #33739 at National Championship |
+| :---: | :---: |
+| ![National Award](media/national-award.jpeg) | ![National Team](media/national-team.jpeg) |
+
+| Institutional Backing — PM SHRI KV Rohtak (With Principal & Faculty) |
+| :---: |
+| ![KV Rohtak Team](media/school-institutional.jpeg) |
+
+---
+
+### Official Media & Journey Documentation
+* **Team #33739 Official Instagram:** [@ftc_kvrohtak](https://https://instagram.com/ftc_kvrohtak)
+* **School Feature Documentary (7m 15s):** [Watch Team #33739 Build, Arena & National Championship Journey](https://https://instagram.com/reel/DVKoS-Jk4gQ/)
