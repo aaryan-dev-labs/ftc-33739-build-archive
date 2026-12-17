@@ -26,3 +26,9 @@ Built a full-scale FIRST Tech Challenge competition robot from scratch on a cons
 ---
 
 *Note: Original competition workspace files were archived post-season; `src/` documents the exact control architecture and hybrid Java/Blocks logic used during the season.*
+
+---
+
+### Official Media & Journey Documentation
+* **Team #33739 Official Instagram:** [@ftc_kvrohtak](https://www.instagram.com/ftc_kvrohtak)
+* **School Feature Documentary (7m 15s):** [Watch Team #33739 Build, Arena & National Championship Journey](https://www.instagram.com/reel/DVKoS-Jk4gQ/)
